@@ -299,12 +299,13 @@ class Backend():
         dst = os.path.join(self.GUFW_PATH, new + '.profile')
         
         if os.path.isfile(dst): # User could import a profile with same English name > It's OK
-            return
+            return False
         print('renaming '+src+' a '+dst)
         try:
             os.rename(src, dst)
+            return True
         except Exception:
-            pass
+            return False
     
     def export_profile(self, profile, dst):
         src = os.path.join(self.GUFW_PATH, profile + '.profile')
