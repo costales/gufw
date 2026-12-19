@@ -298,24 +298,15 @@ class Firewall():
         files.sort(key=lambda x: os.path.getctime(x)) # Sort by time and date
         
         for profile in files:
-            profiles.append(_(os.path.splitext(os.path.basename(profile))[0]).replace(' ', '_')) # Filename without path and extension
+            profiles.append(os.path.splitext(os.path.basename(profile))[0]) # Filename without path and extension
         
-        for profile in profiles:
-            if profile == _("Home") and profile != 'Home':
-                self.backend.rename_file_profile('Home', _("Home"))
-                self.add_to_log(_("Renamed profile: ") + 'Home' + " > " + _("Home"))
-                if default_profile == 'Home':
-                    self.set_cfg_value('Profile', _("Home"))
-            if profile == _("Office") and profile != 'Office':
-                self.backend.rename_file_profile('Office', _("Office"))
-                self.add_to_log(_("Renamed profile: ") + 'Office' + " > " + _("Office"))
-                if default_profile == 'Office':
-                    self.set_cfg_value('Profile', _("Office"))
-            if profile == _("Public") and profile != 'Public':
-                self.backend.rename_file_profile('Public', _("Public"))
-                self.add_to_log(_("Renamed profile: ") + 'Public' + " > " + _("Public"))
-                if default_profile == 'Public':
-                    self.set_cfg_value('Profile', _("Public"))
+        for default_name in ('Home', 'Office', 'Public'):
+            localized_name = _(default_name).replace(' ', '_')
+            if default_name in profiles and localized_name != default_name:
+                if self.backend.rename_file_profile(default_name, localized_name):
+                    self.add_to_log(_("Renamed profile: ") + default_name + " > " + localized_name)
+                    if default_profile == default_name:
+                        self.set_cfg_value('Profile', localized_name)
     
     def _compose_rules(self, ufw_rules, profile_rules):
         rules = []
