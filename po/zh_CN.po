@@ -31,11 +31,11 @@ msgstr ""
 
 #: gufw/gufw/instance.py:81
 msgid "Please, just one Gufw's instance"
-msgstr ""
+msgstr "只能运行一个 Gufw 实例"
 
 #: gufw/gufw/instance.py:82
 msgid "Gufw is already running. If this is wrong, remove the file: "
-msgstr ""
+msgstr "Gufw 已在运行。如有误，请删除文件： "
 
 #: gufw/gufw/model/firewall.py:61
 msgid "Deleting previous rules: "
@@ -80,7 +80,7 @@ msgstr "所有接口"
 #: gufw/gufw/view/add.py:472 gufw/gufw/view/update.py:105
 #: gufw/gufw/view/update.py:201 gufw/gufw/view/update.py:226
 msgid "Not Forward"
-msgstr ""
+msgstr "不转发"
 
 #: gufw/gufw/view/add.py:142 gufw/gufw/view/add.py:272
 #: gufw/gufw/view/add.py:547 gufw/gufw/view/add.py:555
@@ -96,15 +96,15 @@ msgstr "端口： "
 #: gufw/gufw/view/add.py:198 gufw/gufw/view/add.py:207
 #: gufw/gufw/view/update.py:137
 msgid "Choose a TCP or UDP Protocol with a range of ports"
-msgstr ""
+msgstr "选择 TCP 或 UDP 协议及端口范围"
 
 #: gufw/gufw/view/add.py:356 gufw/gufw/view/update.py:192
 msgid "The IP/Port will be forward to this interface"
-msgstr ""
+msgstr "IP/端口将转发到此接口"
 
 #: gufw/gufw/view/add.py:359 gufw/gufw/view/update.py:195
 msgid "You need to set an Interface for forwarding to this another interface"
-msgstr ""
+msgstr "要转发到另一个接口，你需要设置一个接口"
 
 #: gufw/gufw/view/add.py:382
 msgid "Error: Firewall is disabled"
@@ -148,11 +148,11 @@ msgstr "\"什么都不会改变\""
 
 #: gufw/gufw/view/gufw.py:172
 msgid "Rules"
-msgstr ""
+msgstr "规则"
 
 #: gufw/gufw/view/gufw.py:177
 msgid "Report"
-msgstr ""
+msgstr "报告"
 
 #: gufw/gufw/view/gufw.py:183 data/ui/add.ui:754 data/ui/update.ui:188
 msgid "Log"
@@ -160,7 +160,7 @@ msgstr "记录"
 
 #: gufw/gufw/view/gufw.py:221 gufw/gufw/view/gufw.py:241
 msgid "Nº"
-msgstr "Nº"
+msgstr "编号"
 
 #: gufw/gufw/view/gufw.py:227
 msgid "Rule"
@@ -314,15 +314,15 @@ msgstr "改变传出政策上有一个错误"
 
 #: gufw/gufw/view/gufw.py:404
 msgid "Routed: "
-msgstr ""
+msgstr "路由： "
 
 #: gufw/gufw/view/gufw.py:405
 msgid "Routed policy changed"
-msgstr ""
+msgstr "路由策略已更改"
 
 #: gufw/gufw/view/gufw.py:407
 msgid "There was an error changing the routed policy"
-msgstr ""
+msgstr "更改路由策略时出错"
 
 #: gufw/gufw/view/gufw.py:428 gufw/gufw/view/gufw.py:520
 msgid "Select just one row"
@@ -424,7 +424,7 @@ msgstr " 进入 "
 
 #: gufw/gufw/view/gufw.py:630
 msgid " FWD "
-msgstr ""
+msgstr " 转发 "
 
 #: gufw/gufw/view/gufw.py:632
 msgid "Anywhere"
@@ -432,11 +432,11 @@ msgstr "任何地方"
 
 #: gufw/gufw/view/gufw.py:634
 msgid "(log)"
-msgstr ""
+msgstr "（日志）"
 
 #: gufw/gufw/view/gufw.py:636
 msgid "(log-all)"
-msgstr ""
+msgstr "（全部日志）"
 
 #: gufw/gufw/view/gufw.py:638
 msgid " (out)"
@@ -464,7 +464,7 @@ msgstr "你需要在至/从域插入IP/端口"
 
 #: gufw/gufw/view/gufw.py:736
 msgid "Insert number bigger that number of rules"
-msgstr ""
+msgstr "插入的编号大于规则数量"
 
 #: gufw/gufw/view/gufw.py:736
 msgid ""
@@ -562,11 +562,11 @@ msgstr "确认删除对话框：禁用"
 
 #: gufw/gufw/view/preferences.py:190
 msgid "Show profiles: Enabled"
-msgstr ""
+msgstr "显示配置文件：已启用"
 
 #: gufw/gufw/view/preferences.py:198
 msgid "Show profiles: Disabled"
-msgstr ""
+msgstr "显示配置文件：已禁用"
 
 #: gufw/gufw/view/preferences.py:210
 msgid "Refresh Interval: "
@@ -574,11 +574,11 @@ msgstr "刷新间隔： "
 
 #: gufw/gufw/view/update.py:79 data/ui/add.ui:1074 data/ui/update.ui:480
 msgid "You need to set an Interface"
-msgstr ""
+msgstr "你需要设置一个接口"
 
 #: gufw/gufw/view/update.py:251
 msgid "No changes were made!"
-msgstr ""
+msgstr "未做任何更改！"
 
 #: gufw/gufw/view/update.py:258
 msgid "Editing rule (Removing): "
@@ -598,7 +598,7 @@ msgstr "关于Gufw防火墙"
 
 #: data/ui/about.ui:21
 msgid "An easy, simple, nice and useful firewall!"
-msgstr ""
+msgstr "一个简单、易用、美观又实用的防火墙！"
 
 #: data/ui/about.ui:670
 msgid "translator-credits"
@@ -692,7 +692,7 @@ msgstr "应用程序："
 
 #: data/ui/add.ui:239
 msgid "Application Filter"
-msgstr ""
+msgstr "应用程序筛选"
 
 #: data/ui/add.ui:270 data/ui/add.ui:271 data/ui/add.ui:589 data/ui/add.ui:590
 msgid "Copy app values and jump to Advanced Tab"
@@ -796,7 +796,7 @@ msgstr "要插入的规则数量"
 
 #: data/ui/add.ui:1011
 msgid "At the end"
-msgstr ""
+msgstr "末尾"
 
 #: data/ui/add.ui:1101
 msgid "Advanced"
@@ -852,7 +852,7 @@ msgstr "_传出:"
 
 #: data/ui/gufw.ui:305
 msgid "_Routed:"
-msgstr ""
+msgstr "_路由："
 
 #: data/ui/gufw.ui:449
 msgid "<b>Firewall</b>"
@@ -882,15 +882,15 @@ msgstr "编辑选中的规则"
 
 #: data/ui/gufw.ui:642
 msgid "Pause Listening Report"
-msgstr ""
+msgstr "暂停监听报告"
 
 #: data/ui/gufw.ui:643 data/ui/gufw.ui:658
 msgid "Pause"
-msgstr ""
+msgstr "暂停"
 
 #: data/ui/gufw.ui:657
 msgid "See current Listening Report"
-msgstr ""
+msgstr "查看当前监听报告"
 
 #: data/ui/gufw.ui:674
 msgid "Create a rule from the listening report..."
@@ -946,7 +946,7 @@ msgstr "显示删除规则的确认对话框"
 
 #: data/ui/preferences.ui:196
 msgid "Show profiles"
-msgstr ""
+msgstr "显示配置文件"
 
 #: data/ui/preferences.ui:223
 msgid "<b>Gufw</b>"
